@@ -1,4 +1,5 @@
 import './App.css'
+import UserCard from './assets/UserCard';
 
 const userData = [
 { id: 1, name: "Piotr Orzel", age: 49, status: "offline"},
@@ -18,12 +19,8 @@ function App() {
     <h1>Lista uzytkownikow</h1>
     <div className="user-list">
       {userData.map((user) => (
-        <div key={user.id} className="user-card">
-          <h2>{user.name}</h2>
-          <p>Wiek: {user.age}</p>
-          <p>Status: {user.status}</p>
-        </div>
-      ))}
+        <UserCard id={user.id} name={user.name} age={user.age} status={user.status}/>
+       ))}
    </div>
   </div>
   )
