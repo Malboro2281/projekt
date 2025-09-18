@@ -1,0 +1,12 @@
+.app {
+  padding: 5px;
+}
+.user-card {
+  background-color: blanchedalmond;
+  border-radius: 15px;
+  width: 200px;
+  margin: 10px;
+}
+.user-list {
+  display: flex;
+}
